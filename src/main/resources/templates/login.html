@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <img src="/bottle.jpg" alt="Personalised steel water bottles">
+  <section>
+    <p class="tags"><span>high quality</span><span>healthy</span><span>offer</span></p>
+    <h1>Login</h1>
+    <form action="/login" method="post">
+      <label for="userId">user id</label>
+      <input id="userId" name="userId" required>
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" required>
+      <p class="error" th:if="${error}" th:text="${error}"></p>
+      <button type="submit">Log in</button>
+    </form>
+  </section>
+</main>
+</body>
+</html>
